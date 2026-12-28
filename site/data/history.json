@@ -1,0 +1,1917 @@
+{
+ "moving_averages": [
+  {
+   "label": "다우지수",
+   "unit": "pt",
+   "source": "FRED DJIA",
+   "ma5": 49960.26,
+   "ma10": 49189.85,
+   "ma20": 49932.53,
+   "last_date": "2026-12-24"
+  },
+  {
+   "label": "나스닥종합지수",
+   "unit": "pt",
+   "source": "FRED NASDAQCOM",
+   "ma5": 24973.51,
+   "ma10": 24273.94,
+   "ma20": 24252.34,
+   "last_date": "2026-12-24"
+  },
+  {
+   "label": "S&P500",
+   "unit": "pt",
+   "source": "FRED SP500",
+   "ma5": 7308.72,
+   "ma10": 7150.85,
+   "ma20": 7228.98,
+   "last_date": "2026-12-23"
+  },
+  {
+   "label": "VIX 변동성지수",
+   "unit": "pt",
+   "source": "FRED VIXCLS",
+   "ma5": 17.56,
+   "ma10": 21.11,
+   "ma20": 21.34,
+   "last_date": "2026-12-23"
+  },
+  {
+   "label": "달러지수 (연준 광의 명목지수)",
+   "unit": "pt",
+   "source": "FRED DTWEXBGS",
+   "ma5": 125.79,
+   "ma10": 125.32,
+   "ma20": 124.76,
+   "last_date": "2026-12-18"
+  },
+  {
+   "label": "국제유가 WTI",
+   "unit": "달러/배럴",
+   "source": "FRED DCOILWTICO",
+   "ma5": 83.71,
+   "ma10": 82.22,
+   "ma20": 83.32,
+   "last_date": "2026-12-22"
+  },
+  {
+   "label": "미국 10년물 국채금리",
+   "unit": "%",
+   "source": "FRED DGS10",
+   "ma5": 4.98,
+   "ma10": 4.93,
+   "ma20": 4.96,
+   "last_date": "2026-12-22"
+  }
+ ],
+ "flow_cumulative_note": "외국인 수급 5일·10일·20일 누적은 일별 확정치 기록이 부족해 확인 불가입니다. 거래소 확정치를 기록한 뒤부터 매일 저녁 9시 갱신에서 자동 계산합니다.",
+ "generated_at_kst": "2026-12-28 12:36",
+ "note": "이번 달 1일부터 어제까지의 기초 자료입니다. 확인 가능한 수치만 채우고, 확인 못 한 항목은 사유와 함께 확인 불가로 표시합니다.",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "weekday": "일",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "주말 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "토",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "주말 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "금",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "성탄절 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "목",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 50539.15,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 25187.15,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": null,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": null,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": null,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": null,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": null,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": 9743.25,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "수",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 50106.46,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 25028.96,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7378.44,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 15.68,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": null,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": null,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": null,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "화",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 49781.23,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24745.98,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7318.07,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 17.35,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": null,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 86.64,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 5.02,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "월",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 49799.83,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 25017.28,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7349.16,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 17.0,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": null,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인 불가",
+     "reason": "FRED에 해당 날짜 값이 아직 반영되지 않았습니다."
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 84.47,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 5.02,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "일",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "주말 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "토",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "주말 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "금",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 49574.63,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24888.18,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7301.33,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 17.39,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 125.8799,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 83.67,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 4.98,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "목",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 48973.79,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24420.18,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7196.6,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 20.38,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 125.7824,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 83.67,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 4.99,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "수",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 47916.42,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 23448.5,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 6974.08,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 23.77,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 126.1337,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 80.1,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 4.9,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "화",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 47713.51,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 23106.43,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 6893.46,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 25.4,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 125.573,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 77.73,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 4.84,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "월",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 48499.55,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 23308.75,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 6984.58,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 24.61,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 125.5745,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 79.19,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 4.86,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "일",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "주말 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "토",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "주말 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "금",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 48993.88,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 23587.96,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7066.17,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 23.25,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 125.1602,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 79.0,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 4.88,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "목",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 49148.59,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 23334.34,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7046.57,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 26.23,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 125.2032,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 83.75,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 4.93,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "수",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 50735.17,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24063.38,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7258.07,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 20.73,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 124.5577,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 83.93,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 4.92,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "화",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 50738.8,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24026.1,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7257.08,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 21.83,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 124.7366,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 84.21,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 5.01,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "월",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 50420.61,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 23826.04,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7222.54,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 23.26,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 124.5827,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 83.58,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 5.01,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "일",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "주말 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "토",
+   "closed": true,
+   "items": [
+    {
+     "label": "시장 개장 여부",
+     "value": null,
+     "unit": "",
+     "source": "거래일 기준",
+     "status": "확인 불가",
+     "reason": "주말 휴장 (국내·미국 시장)이라 당일 수치가 없습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "금",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 50760.79,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24186.78,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7297.07,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 21.67,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 124.5892,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 85.15,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 5.01,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "weekday": "목",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 51156.87,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24773.02,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7405.98,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 18.46,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 124.6154,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 84.71,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 5.08,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "수",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 51257.32,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24689.01,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7401.26,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 18.21,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 124.4114,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 87.39,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 5.07,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "화",
+   "closed": false,
+   "items": [
+    {
+     "label": "코스피 외국인 순매수",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "삼성전자·SK하이닉스 외국인 수급",
+     "value": null,
+     "unit": "억 원",
+     "source": "한국거래소 KRX",
+     "status": "확인 불가",
+     "reason": "거래소 확정치를 아직 기록하지 않았습니다. 로그인 조회 후 기록하면 채워집니다."
+    },
+    {
+     "label": "원·달러 환율 (종가)",
+     "value": null,
+     "unit": "원",
+     "source": "한국은행 ECOS 731Y003",
+     "status": "확인 불가",
+     "reason": "ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+    },
+    {
+     "label": "다우지수",
+     "value": 50935.33,
+     "unit": "pt",
+     "source": "FRED DJIA",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "나스닥종합지수",
+     "value": 24800.05,
+     "unit": "pt",
+     "source": "FRED NASDAQCOM",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "S&P500",
+     "value": 7404.2,
+     "unit": "pt",
+     "source": "FRED SP500",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "VIX 변동성지수",
+     "value": 19.08,
+     "unit": "pt",
+     "source": "FRED VIXCLS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "달러지수 (연준 광의 명목지수)",
+     "value": 124.3031,
+     "unit": "pt",
+     "source": "FRED DTWEXBGS",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "국제유가 WTI",
+     "value": 86.72,
+     "unit": "달러/배럴",
+     "source": "FRED DCOILWTICO",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "미국 10년물 국채금리",
+     "value": 5.06,
+     "unit": "%",
+     "source": "FRED DGS10",
+     "status": "확인",
+     "reason": null
+    },
+    {
+     "label": "필라델피아 반도체지수 (SOX)",
+     "value": null,
+     "unit": "pt",
+     "source": "Nasdaq Index 공식 페이지",
+     "status": "확인 불가",
+     "reason": "Nasdaq 공식 페이지에서 해당 날짜 종가를 아직 확인하지 못했습니다."
+    }
+   ]
+  }
+ ]
+}

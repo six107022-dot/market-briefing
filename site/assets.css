@@ -12,3 +12,8 @@ button{background:#17352a;color:#fff;border:0;padding:10px 16px;border-radius:10
 .group{margin:22px 4px 2px;font-size:1.15rem;color:#17352a}
 .notice{background:#fff8e1;border:1px solid #f0dfa8;border-radius:10px;padding:10px 12px;margin:10px 0;font-size:.9rem}
 .notice p{margin:4px 0}
+.toc{background:#fff;border-radius:14px;padding:14px 16px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.toc h2{margin:0 0 8px;font-size:1.05rem}.toc ol{margin:0;padding-left:20px}.toc li{margin:4px 0}
+.guide{background:#fff8e1;border:1px solid #f0dfa8;border-radius:14px;padding:14px 16px;margin:12px 0}
+.guide h2{margin:0 0 8px;font-size:1.05rem}.guide p,.guide li{font-size:.92rem}
+details.card summary{cursor:pointer;font-weight:700;font-size:1.02rem}
