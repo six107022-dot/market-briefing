@@ -5,8 +5,18 @@
 <link rel="stylesheet" href="assets.css"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3476991310180616" crossorigin="anonymous"></script></head><body>
 <header><div class="head"><div class="brand" role="img" aria-label="돈토리"></div><div><h1>김본부장의 오늘 증시 수급 브리핑 현황판</h1><p>외국인·기관 자금 흐름과 글로벌 시장 위험 데이터를 매일 확인하는 증시 상황실</p>
 <p class="meta">매일 오전 9시 · 저녁 9시 (한국시간) 기준 · 거래소 정규장 기준, 넥스트레이드 합산 제외</p></div></div></header>
-<nav><a href="./">오늘 현황</a><a href="briefing/">날짜별 브리핑</a><a href="stocks/">종목별 수급</a><a href="sources.html">출처와 기준</a><a href="https://money-calculator-31f.pages.dev/">무료 생활 계산기</a><a href="https://blog.naver.com/six1070">김본부장 블로그</a></nav>
+<nav><a href="./">오늘 현황</a><a href="briefing/">날짜별 브리핑</a><a href="stocks/">종목별 수급</a><a href="#guide">수급현황표 보는법</a><a href="sources.html">출처와 기준</a><a href="https://money-calculator-31f.pages.dev/">무료 생활 계산기</a><a href="https://blog.naver.com/six1070">김본부장 블로그</a></nav>
 <main>
+<section class="card summary" id="today-summary"><h2>오늘 한눈에 보기</h2>
+<p class="muted" id="summary-updated">불러오는 중…</p>
+<div id="summary-body"><p>오늘 수치를 불러오고 있습니다.</p></div>
+<div class="reading-order"><h3>처음 오셨다면 이 순서로 보세요</h3><ol>
+<li><strong>외국인 수급</strong> — 오늘 외국인이 한국 주식을 샀는지 팔았는지 먼저 확인하세요.</li>
+<li><strong>5일·20일 누적</strong> — 하루가 아니라 최근 흐름이 이어지는지 보세요.</li>
+<li><strong>삼성전자·SK하이닉스</strong> — 반도체 대형주에 돈이 들어오는지 확인하세요.</li>
+<li><strong>환율·미국 지표</strong> — 원·달러 환율, 미국 금리와 반도체지수, VIX로 바깥 분위기를 확인하세요.</li>
+<li><strong>경제 캘린더</strong> — 앞으로 시장이 흔들릴 수 있는 발표 일정을 미리 보세요.</li></ol>
+<p class="muted">숫자 하나만으로 시장을 판단하지 마세요. 아래 <a href="#guide">수급현황표 보는법</a>에서 각 숫자의 뜻을 쉽게 설명했습니다.</p></div></section>
 <section class="guide"><h2>먼저 읽어 주세요 · 확인 불가 안내</h2>
 <p>수치가 비어 있는 항목은 추정하지 않고 <strong>확인 불가</strong>로 표시합니다. 사유와 갱신 시간은 아래와 같고, 각 카드에도 함께 적혀 있습니다.</p>
 <ul>
@@ -18,7 +28,7 @@
 <nav class="toc"><h2>목차</h2><ol>
 <li><a href="#flow">외국인 수급</a></li><li><a href="#global">종합 시장 상황판</a></li>
 <li><a href="#calendar-sec">투자 경제 캘린더</a></li><li><a href="#disc-sec">국내 주요 실적·공시</a></li>
-<li><a href="#draft-sec">네이버 블로그 게시용 원고</a></li><li><a href="#howto">읽는 법</a></li></ol></nav>
+<li><a href="#draft-sec">네이버 블로그 게시용 원고</a></li><li><a href="#guide">수급현황표 보는법</a></li><li><a href="#faq">자주 묻는 질문</a></li></ol></nav>
 <p class="muted" id="updated">불러오는 중…</p>
 <div id="items"></div>
 <section class="card" id="calendar-sec"><h2>투자 경제 캘린더</h2>
@@ -28,14 +38,102 @@
 <p class="muted">아래 원고를 복사해 블로그에 붙여넣을 수 있습니다. 확인되지 않은 항목은 원고에 넣지 않습니다.</p>
 <textarea id="draft" readonly></textarea>
 <p><button onclick="navigator.clipboard.writeText(document.getElementById('draft').value)">원고 복사</button></p></section>
+<section class="card" id="guide"><h2>수급현황표 보는법 · 초보 안내</h2>
+<p>이 현황판은 <strong>누가 사고팔았는지(수급)</strong>와 <strong>바깥 시장 분위기</strong>를 한곳에서 확인하는 곳입니다. 아래 설명을 한 번 읽어 두면 매일 숫자가 훨씬 쉽게 보입니다.</p>
+
+<details open><summary>1. 코스피 외국인 당일 순매수</summary>
+<p><strong>무엇인가요?</strong> 오늘 외국인이 코스피 주식을 산 금액에서 판 금액을 뺀 값입니다. <strong>플러스(+)</strong>면 산 쪽이 많았고, <strong>마이너스(-)</strong>면 판 쪽이 많았다는 뜻입니다.</p>
+<p><strong>어떻게 보나요?</strong> 금액이 클수록 그날 외국인 자금의 방향이 뚜렷했다고 볼 수 있습니다. 다만 하루 수치는 환율·미국 증시·지수 만기 같은 일시적 요인에도 흔들리므로, 아래 5일·20일 누적과 함께 보세요.</p></details>
+
+<details><summary>2. 최근 5거래일·20거래일 외국인 누적</summary>
+<p><strong>무엇인가요?</strong> 최근 5거래일(약 1주일)과 20거래일(약 1개월) 동안 외국인이 산 금액과 판 금액의 합계입니다.</p>
+<p><strong>어떻게 보나요?</strong> 5일과 20일이 모두 플러스면 외국인 매수가 이어지는 흐름, 모두 마이너스면 매도가 이어지는 흐름으로 읽을 수 있습니다. 둘이 반대 방향이면 최근에 흐름이 바뀌고 있는지 살펴보세요. 하루 수치보다 흐름을 보는 데 더 도움이 됩니다.</p></details>
+
+<details><summary>3. 삼성전자·SK하이닉스 외국인 수급</summary>
+<p><strong>무엇인가요?</strong> 외국인 자금이 반도체 대형주 두 종목에 들어왔는지 나갔는지 보여 줍니다. 두 종목은 코스피에서 차지하는 비중이 커서 시장 전체 분위기를 가늠하는 참고가 됩니다.</p>
+<p><strong>어떻게 보나요?</strong> 코스피 전체 외국인 수급과 방향이 같은지 비교하세요. 전체는 팔았는데 두 종목만 샀다면 반도체 쪽으로 돈이 몰린 날일 수 있습니다. 반대로 두 종목만 팔았다면 반도체 업종 소식을 함께 확인하세요.</p></details>
+
+<details><summary>4. 원·달러 환율</summary>
+<p><strong>무엇인가요?</strong> 달러 1개를 사는 데 필요한 원화 금액입니다. 숫자가 <strong>오르면</strong> 원화 가치가 약해진 것(원화 약세), <strong>내리면</strong> 원화 가치가 강해진 것(원화 강세)입니다.</p>
+<p><strong>어떻게 보나요?</strong> 환율이 빠르게 오르는 날에는 외국인 자금이 빠져나가는 경우가 있어 외국인 수급과 함께 보면 좋습니다. 다만 환율만으로 주식 방향이 정해지지는 않습니다.</p></details>
+
+<details><summary>5. 미국 10년물 국채금리</summary>
+<p><strong>무엇인가요?</strong> 미국 정부가 10년 만기로 돈을 빌릴 때의 금리로, 전 세계 금리의 기준점 역할을 합니다.</p>
+<p><strong>어떻게 보나요?</strong> 금리가 빠르게 오르면 주식, 특히 성장주에 부담이 되는 경우가 많고, 내리면 부담이 줄어드는 경우가 많습니다. 하루 변동보다 며칠 동안의 방향을 보세요.</p></details>
+
+<details><summary>6. 필라델피아 반도체지수 (SOX)</summary>
+<p><strong>무엇인가요?</strong> 미국 반도체 기업들의 주가를 모은 지수입니다. 삼성전자·SK하이닉스 같은 한국 반도체주가 다음 날 어떻게 움직일지 가늠하는 참고 지표로 많이 봅니다.</p>
+<p><strong>어떻게 보나요?</strong> SOX가 크게 오른 날은 한국 반도체주에도 좋은 분위기가 이어질 수 있지만, 반드시 그렇게 되는 것은 아닙니다. 삼성전자·SK하이닉스 외국인 수급이 실제로 들어오는지 함께 확인하세요.</p></details>
+
+<details><summary>7. VIX 변동성지수</summary>
+<p><strong>무엇인가요?</strong> 미국 주식시장 투자자들이 앞으로의 흔들림을 얼마나 예상하는지 보여 주는 지수라서 흔히 '공포지수'라고 부릅니다.</p>
+<p><strong>어떻게 보나요?</strong> 일반적으로 20 아래면 비교적 차분한 분위기, 20~30이면 불안이 커진 상태, 30을 넘으면 공포가 큰 상태로 봅니다. 숫자가 갑자기 뛰면 시장이 놀란 일이 있는지 뉴스를 확인하세요.</p></details>
+
+<details><summary>8. 달러지수</summary>
+<p><strong>무엇인가요?</strong> 달러가 다른 나라 돈에 비해 얼마나 강한지 보여 줍니다. 이 현황판의 달러지수는 미국 연방준비제도의 광의 명목지수라서 뉴스에서 흔히 말하는 ICE 달러지수(DXY)와 숫자가 다릅니다.</p>
+<p><strong>어떻게 보나요?</strong> 달러가 강해지면 원·달러 환율이 오르고 외국인 자금이 신흥국에서 빠져나가는 경우가 있어 환율·외국인 수급과 함께 보세요.</p></details>
+
+<details><summary>9. 국제유가 WTI</summary>
+<p><strong>무엇인가요?</strong> 미국산 원유(WTI)의 배럴당 가격입니다. 기름값은 물가와 기업 비용에 영향을 줍니다.</p>
+<p><strong>어떻게 보나요?</strong> 유가가 빠르게 오르면 물가 부담이 커져 금리 인하 기대가 늦어질 수 있습니다. 하루 등락보다 큰 흐름과 이유(공급·수요 소식)를 함께 보세요.</p></details>
+
+<h3>읽을 때 꼭 지킬 주의사항</h3>
+<ul>
+<li><strong>하루 수치만으로 판단하지 마세요.</strong> 수급은 하루에도 방향이 바뀝니다. 5일·20일 누적과 함께 보세요.</li>
+<li><strong>확정과 잠정을 구분하세요.</strong> 장중·15:30경 수치는 잠정이라 마감 후 확정치와 다를 수 있습니다. 이 현황판은 확인된 수치만 표시하고, 확인 못 한 항목은 '확인 불가'로 적습니다.</li>
+<li><strong>기준 시각을 확인하세요.</strong> 미국 지표는 미국 장 마감 기준이라 한국 날짜와 하루 차이 날 수 있습니다. 각 카드의 기준일과 출처를 함께 보세요.</li>
+<li><strong>수급은 원인이 아니라 결과입니다.</strong> 외국인이 샀다는 사실만으로 주가가 오르는 것은 아닙니다. 실적·공시·경제 일정과 함께 보세요.</li>
+<li>이 현황판은 정보 제공 목적이며 <strong>투자 권유가 아닙니다.</strong> 매매 판단과 책임은 본인에게 있습니다.</li>
+</ul></section>
+
+<section class="card" id="faq"><h2>자주 묻는 질문</h2>
+<details><summary>왜 어떤 항목은 '확인 불가'인가요?</summary><p>공식 확정치를 아직 확인하지 못했거나 수집에 실패한 경우입니다. 추정 숫자를 만들지 않기 위해 비워 두고, 사유와 갱신 시간을 카드에 적어 둡니다.</p></details>
+<details><summary>수치는 언제 갱신되나요?</summary><p>매일 오전 9시와 저녁 9시(한국시간) 기준으로 확인합니다. 외국인 수급 확정치는 거래일 저녁에 반영되고, 미국 지표는 미국 장 마감 후 다음 날 오전에 반영됩니다.</p></details>
+<details><summary>빨간색과 파란색은 무슨 뜻인가요?</summary><p>국내 증시 관례대로 상승·증가는 빨간색, 하락·감소는 파란색으로 표시합니다.</p></details>
+<details><summary>어제와 비교하려면 어디를 보나요?</summary><p>상단 메뉴의 <a href="briefing/">날짜별 브리핑</a>에서 날짜별 기록을, <a href="stocks/">종목별 수급</a>에서 삼성전자·SK하이닉스 흐름을 볼 수 있습니다.</p></details>
+</section>
 <section class="card" id="howto"><h2>읽는 법</h2>
 <p><strong>확정</strong>은 거래소·공식 출처에서 확인한 수치, <strong>예정</strong>은 공식 발표 일정, <strong>전망</strong>은 기관·증권사 예상, <strong>추진</strong>은 아직 확정되지 않은 계획을 뜻합니다. 이 페이지는 전망과 확정을 섞어 쓰지 않으며, 검증되지 않은 정보는 표시하지 않습니다. 지표는 시장 상황을 확인하는 참고 자료이며 매매 신호가 아닙니다.</p></section>
 </main>
 <footer>정보 제공 목적이며 투자 권유가 아닙니다. 수치는 기준 시각과 출처를 함께 확인하세요. © 김본부장</footer>
 <script>
+
+const EXPLAIN=[
+ ['외국인 당일','외국인이 오늘 산 금액에서 판 금액을 뺀 값입니다. +면 매수, -면 매도가 많았다는 뜻입니다.'],
+ ['5거래일','최근 약 1주일 동안 외국인이 사고판 합계입니다. 하루보다 흐름을 보기 좋습니다.'],
+ ['20거래일','최근 약 1개월 동안 외국인이 사고판 합계입니다. 큰 방향을 확인하세요.'],
+ ['삼성전자','외국인 자금이 삼성전자에 들어왔는지 나갔는지 보여 줍니다.'],
+ ['SK하이닉스','외국인 자금이 SK하이닉스에 들어왔는지 나갔는지 보여 줍니다.'],
+ ['환율','달러 1개를 사는 데 필요한 원화입니다. 오르면 원화 약세, 내리면 원화 강세입니다.'],
+ ['10년물','전 세계 금리의 기준점입니다. 빠르게 오르면 주식에 부담이 되는 경우가 많습니다.'],
+ ['반도체지수','미국 반도체 기업들의 지수입니다. 한국 반도체주 분위기를 가늠하는 참고입니다.'],
+ ['VIX','시장의 불안 정도를 보여 줍니다. 20 아래면 차분, 30을 넘으면 공포가 큰 상태로 봅니다.'],
+ ['달러지수','달러의 강세·약세를 보여 줍니다. 강해지면 환율과 외국인 자금에 영향을 줄 수 있습니다.'],
+ ['WTI','국제 원유 가격입니다. 빠르게 오르면 물가 부담이 커질 수 있습니다.'],
+ ['다우','미국 대형 우량주 30개의 지수입니다.'],
+ ['나스닥','미국 기술주 중심의 지수입니다.'],
+ ['S&P500','미국 대표 기업 500개의 지수입니다. 미국 시장 전체 분위기를 봅니다.']
+];
+function explain(label){const f=EXPLAIN.find(e=>label.includes(e[0]));return f?f[1]:'';}
+function findItem(d,key){return d.items.find(it=>it.label.includes(key));}
+function dirText(it){if(!it||it.value===null)return '확인 불가';const v=Number(it.value);return (v>0?'순매수 ':v<0?'순매도 ':'보합 ')+Math.abs(v).toLocaleString('ko-KR')+' '+it.unit;}
 const GROUP_ORDER=['외국인 수급','종합 시장 상황판'];
 fetch('data/latest.json').then(r=>r.json()).then(d=>{
  document.getElementById('updated').textContent='마지막 갱신: '+d.updated_at_kst+' KST · '+d.basis_note;
+
+ const okCount=d.items.filter(it=>it.value!==null).length;
+ document.getElementById('summary-updated').textContent='마지막 갱신: '+d.updated_at_kst+' KST · 확인된 항목 '+okCount+'개 / 전체 '+d.items.length+'개';
+ const flow=findItem(d,'외국인 당일'), sam=findItem(d,'삼성전자'), hynix=findItem(d,'SK하이닉스');
+ const sox=findItem(d,'반도체지수'), vix=findItem(d,'VIX'), fx=findItem(d,'환율');
+ const us=[findItem(d,'다우'),findItem(d,'나스닥'),findItem(d,'S&P500')].filter(it=>it&&it.change);
+ const usUp=us.filter(it=>it.change.trim().startsWith('+')).length;
+ const usText=us.length?('미국 주요 지수 '+us.length+'개 중 '+usUp+'개 상승'+(sox&&sox.change?', 반도체지수 '+sox.change:'')):'미국 지수 확인 불가';
+ document.getElementById('summary-body').innerHTML=
+  '<ul class="summary-list">'
+  +'<li><strong>외국인 수급:</strong> '+dirText(flow)+' (삼성전자 '+dirText(sam)+' · SK하이닉스 '+dirText(hynix)+')</li>'
+  +'<li><strong>바깥 분위기:</strong> '+usText+(vix&&vix.value!==null?', VIX '+Number(vix.value).toLocaleString('ko-KR')+'pt':'')+'</li>'
+  +'<li><strong>환율:</strong> '+(fx&&fx.value!==null?Number(fx.value).toLocaleString('ko-KR')+'원':'확인 불가 (사유는 아래 카드 참고)')+'</li>'
+  +'</ul><p class="muted">위 요약은 확인된 수치만으로 만들었습니다. 확인 불가 항목은 추정하지 않습니다.</p>';
  const box=document.getElementById('items');let lines=[];
  const now=new Date();const pad=n=>String(n).padStart(2,'0');
  const slot=now.getHours()<12?'오전 9시':'오후 9시';
@@ -49,7 +147,7 @@ fetch('data/latest.json').then(r=>r.json()).then(d=>{
    const el=document.createElement('section');el.className='card';
    const cls=it.change&&it.change.trim().startsWith('+')?'up':(it.change&&it.change.trim().startsWith('-')?'down':'');
    const val=it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR',{maximumFractionDigits:2})+' '+it.unit;
-   el.innerHTML=`<h2>${it.label}</h2><div class="big${it.value===null?' na':''}">${val}</div>
+   el.innerHTML=`<h2>${it.label}</h2>${explain(it.label)?'<p class="explain">'+explain(it.label)+'</p>':''}<div class="big${it.value===null?' na':''}">${val}</div>
     <p class="muted">${it.as_of?it.as_of+' · ':''}${it.change?'전일 대비 <span class="change '+cls+'">'+it.change+'</span> · ':''}<span class="badge ${it.status==='확인'?'ok':''}">${it.status}</span></p>
     ${it.value===null&&it.unavailable_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${it.unavailable_reason}</p><p><strong>언제 갱신되나요?</strong> ${it.next_update||'매일 오전 9시·저녁 9시 정기 갱신'}</p></div>`:''}
     <p class="muted">출처: <a href="${it.source_url}" target="_blank" rel="noopener">${it.source}</a></p>`;

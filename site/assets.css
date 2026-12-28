@@ -72,3 +72,17 @@ footer{max-width:760px;margin:0 auto;padding:18px 16px 30px;color:var(--muted);f
   .big{font-size:2.05rem}
   main{padding:20px 16px 8px}
 }
+
+/* 오늘 한눈에·설명·안내 */
+.summary{border:2px solid var(--brand-line);background:#fbfdf7}
+.summary-list{margin:8px 0;padding-left:18px}
+.summary-list li{margin:6px 0;font-size:1rem}
+.reading-order{margin-top:14px;padding-top:12px;border-top:1px solid #e6eae1}
+.reading-order h3{margin:0 0 6px;font-size:1rem;color:var(--brand)}
+.reading-order ol{margin:6px 0;padding-left:22px}
+.reading-order li{margin:5px 0}
+.explain{margin:2px 0 8px;color:var(--muted);font-size:.9rem}
+#guide details,#faq details{border-top:1px solid #e6eae1;padding:10px 0}
+#guide summary,#faq summary{cursor:pointer;font-weight:700;color:var(--brand)}
+#guide details p,#faq details p{margin:8px 0}
+#guide h3{margin:18px 0 6px;color:var(--brand)}
