@@ -1,19 +1,74 @@
-*{box-sizing:border-box}body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:#f6f7f4;color:#1c2420;line-height:1.6}
-header{background:#17352a;color:#fff;padding:20px 16px}header h1{margin:0;font-size:1.35rem}header p{margin:6px 0 0;opacity:.85;font-size:.92rem}
-nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px;background:#eef2e4}nav a{color:#17352a;text-decoration:none;font-weight:700;background:#fff;padding:6px 12px;border-radius:999px;border:1px solid #d5ddc4}
-main{max-width:760px;margin:0 auto;padding:16px}
-.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
-.card h2{margin:0 0 4px;font-size:1.05rem}.big{font-size:1.7rem;font-weight:800}.muted{color:#667;font-size:.88rem}
-.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#fff3cd;font-size:.8rem;font-weight:700}
-.badge.ok{background:#d9f2e2}.up{color:#c62828}.down{color:#1565c0}
-footer{max-width:760px;margin:0 auto;padding:16px;color:#667;font-size:.88rem}
-a{color:#17603f}textarea{width:100%;min-height:220px;padding:12px;border-radius:10px;border:1px solid #ccc;font:inherit}
-button{background:#17352a;color:#fff;border:0;padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer}
-.group{margin:22px 4px 2px;font-size:1.15rem;color:#17352a}
-.notice{background:#fff8e1;border:1px solid #f0dfa8;border-radius:10px;padding:10px 12px;margin:10px 0;font-size:.9rem}
+/* 김본부장의 오늘 증시 수급 브리핑 현황판 — 색상 체계
+   브랜드: 짙은 녹색(#17352a) + 연한 녹색 배경(#eef2e4, 블로그와 통일)
+   상승: 빨강(#c62828) / 하락: 파랑(#1565c0) — 국내 증시 관례
+   확인: 녹색 배지 / 확인 불가·주의: 노란 배지·연한 노랑 안내 상자 */
+:root{
+  --brand:#17352a; --brand-soft:#eef2e4; --brand-line:#d5ddc4;
+  --ink:#1c2420; --muted:#5f6b64; --bg:#f6f7f4; --card:#ffffff;
+  --up:#c62828; --down:#1565c0;
+  --ok-bg:#d9f2e2; --ok-ink:#14532d;
+  --warn-bg:#fff3cd; --warn-ink:#7a5b00; --warn-box:#fff8e1; --warn-line:#f0dfa8;
+  --link:#17603f; --radius:14px;
+  --shadow:0 1px 3px rgba(23,53,42,.08),0 4px 14px rgba(23,53,42,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Noto Sans KR',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+
+/* 머리말 */
+header{background:var(--brand);color:#fff;padding:22px 16px 20px}
+header .head{max-width:760px;margin:0 auto;display:flex;gap:14px;align-items:center}
+header .brand{width:56px;height:56px;border-radius:50%;flex:0 0 auto;background:#fff url(data:image/jpeg;base64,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) center/cover no-repeat}
+header h1{margin:0;font-size:1.35rem;line-height:1.35;letter-spacing:-.01em}
+header p{margin:5px 0 0;opacity:.88;font-size:.92rem}
+header p.meta{opacity:.72;font-size:.84rem}
+
+/* 상단 메뉴 */
+body>nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:12px 16px;background:var(--brand-soft);border-bottom:1px solid var(--brand-line)}
+body>nav a{color:var(--brand);text-decoration:none;font-weight:700;font-size:.92rem;background:#fff;padding:7px 14px;border-radius:999px;border:1px solid var(--brand-line)}
+body>nav a:active,body>nav a:hover{background:var(--brand);color:#fff}
+
+main{max-width:760px;margin:0 auto;padding:16px 14px 8px}
+
+/* 카드·목차·안내 */
+.card,.toc{background:var(--card);border:1px solid #e6eae1;border-radius:var(--radius);padding:18px 16px;margin:12px 0;box-shadow:var(--shadow)}
+.card h2,.toc h2{margin:0 0 6px;font-size:1.06rem;color:var(--brand)}
+.guide{background:var(--warn-box);border:1px solid var(--warn-line);border-radius:var(--radius);padding:16px;margin:12px 0}
+.guide h2{margin:0 0 8px;font-size:1.06rem;color:var(--warn-ink)}
+.guide p,.guide li{font-size:.93rem}
+.guide ul{margin:8px 0;padding-left:18px}
+.guide li{margin:5px 0}
+.toc ol{margin:6px 0 0;padding-left:22px}
+.toc li{margin:6px 0}
+.toc a{font-weight:600}
+
+/* 숫자·상태 */
+.big{font-size:1.85rem;font-weight:800;line-height:1.25;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:2px 0}
+.big.na{color:#9aa39c;font-size:1.45rem}
+.muted{color:var(--muted);font-size:.88rem}
+.change{font-weight:700;font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--warn-bg);color:var(--warn-ink);font-size:.8rem;font-weight:700;vertical-align:1px}
+.badge.ok{background:var(--ok-bg);color:var(--ok-ink)}
+.notice{background:var(--warn-box);border:1px solid var(--warn-line);border-radius:10px;padding:11px 13px;margin:11px 0;font-size:.9rem}
 .notice p{margin:4px 0}
-.toc{background:#fff;border-radius:14px;padding:14px 16px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
-.toc h2{margin:0 0 8px;font-size:1.05rem}.toc ol{margin:0;padding-left:20px}.toc li{margin:4px 0}
-.guide{background:#fff8e1;border:1px solid #f0dfa8;border-radius:14px;padding:14px 16px;margin:12px 0}
-.guide h2{margin:0 0 8px;font-size:1.05rem}.guide p,.guide li{font-size:.92rem}
-details.card summary{cursor:pointer;font-weight:700;font-size:1.02rem}
+.notice strong{color:var(--warn-ink)}
+
+/* 영역 제목 */
+.group{margin:26px 4px 4px;font-size:1.18rem;color:var(--brand);padding-left:11px;border-left:4px solid var(--brand);line-height:1.35}
+details.card summary{cursor:pointer;font-weight:700;font-size:1.02rem;color:var(--brand)}
+details.card[open] summary{margin-bottom:8px}
+
+/* 원고·버튼·링크 */
+a{color:var(--link)}
+textarea{width:100%;min-height:220px;padding:13px;border-radius:10px;border:1px solid #cfd6c9;background:#fbfcfa;font:inherit;font-size:.94rem;line-height:1.7}
+button{background:var(--brand);color:#fff;border:0;padding:12px 20px;border-radius:10px;font-weight:700;font-size:.96rem;cursor:pointer}
+button:active{opacity:.85}
+footer{max-width:760px;margin:0 auto;padding:18px 16px 30px;color:var(--muted);font-size:.87rem;border-top:1px solid #e6eae1}
+#updated{font-weight:600;color:var(--brand)}
+
+@media (min-width:640px){
+  header h1{font-size:1.55rem}
+  .big{font-size:2.05rem}
+  main{padding:20px 16px 8px}
+}
