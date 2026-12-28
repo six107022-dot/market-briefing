@@ -100,6 +100,8 @@
 <script>
 
 const EXPLAIN=[
+ ['코스피 종가','오늘 코스피 지수가 마감한 수준입니다. 전일 대비 등락과 함께 보세요. 15:45 기준 잠정 수치는 저녁 갱신에서 확정치로 맞춥니다.'],
+ ['기관 당일','국내 기관투자자가 오늘 산 금액에서 판 금액을 뺀 값입니다. +면 매수, -면 매도가 많았다는 뜻입니다.'],
  ['외국인 당일','외국인이 오늘 산 금액에서 판 금액을 뺀 값입니다. +면 매수, -면 매도가 많았다는 뜻입니다.'],
  ['5거래일','최근 약 1주일 동안 외국인이 사고판 합계입니다. 하루보다 흐름을 보기 좋습니다.'],
  ['20거래일','최근 약 1개월 동안 외국인이 사고판 합계입니다. 큰 방향을 확인하세요.'],
@@ -137,14 +139,15 @@ fetch('data/latest.json').then(r=>r.json()).then(d=>{
 
  const okCount=d.items.filter(it=>it.value!==null).length;
  document.getElementById('summary-updated').textContent='데이터 적용 시각: '+applied+' KST · 확인된 항목 '+okCount+'개 / 전체 '+d.items.length+'개';
- const flow=findItem(d,'외국인 당일'), sam=findItem(d,'삼성전자'), hynix=findItem(d,'SK하이닉스');
+ const kospi=findItem(d,'코스피 종가'), flow=findItem(d,'외국인 당일'), inst=findItem(d,'기관 당일'), sam=findItem(d,'삼성전자'), hynix=findItem(d,'SK하이닉스');
  const sox=findItem(d,'반도체지수'), vix=findItem(d,'VIX'), fx=findItem(d,'환율');
  const us=[findItem(d,'다우'),findItem(d,'나스닥'),findItem(d,'S&P500')].filter(it=>it&&it.change);
  const usUp=us.filter(it=>it.change.trim().startsWith('+')).length;
  const usText=us.length?('미국 주요 지수 '+us.length+'개 중 '+usUp+'개 상승'+(sox&&sox.change?', 반도체지수 '+sox.change:'')):'미국 지수 확인 불가';
  document.getElementById('summary-body').innerHTML=
   '<ul class="summary-list">'
-  +'<li><strong>외국인 수급:</strong> '+dirText(flow)+' (삼성전자 '+dirText(sam)+' · SK하이닉스 '+dirText(hynix)+')</li>'
+  +(kospi&&kospi.value!==null?'<li><strong>코스피 종가:</strong> '+Number(kospi.value).toLocaleString('ko-KR')+'pt'+(kospi.change?' ('+kospi.change+')':'')+' · 15:45 기준 잠정, 확정치는 저녁 9시 갱신</li>':'')
+  +'<li><strong>외국인·기관 수급:</strong> 외국인 '+dirText(flow)+' · 기관 '+dirText(inst)+' (삼성전자 '+dirText(sam)+' · SK하이닉스 '+dirText(hynix)+')</li>'
   +'<li><strong>바깥 분위기:</strong> '+usText+(vix&&vix.value!==null?', VIX '+Number(vix.value).toLocaleString('ko-KR')+'pt':'')+'</li>'
   +'<li><strong>환율:</strong> '+(fx&&fx.value!==null?Number(fx.value).toLocaleString('ko-KR')+'원':'확인 불가 (사유는 아래 카드 참고)')+'</li>'
   +'</ul><p class="muted">위 요약은 확인된 수치만으로 만들었습니다. 확인 불가 항목은 추정하지 않습니다.</p>';
@@ -163,7 +166,7 @@ fetch('data/latest.json').then(r=>r.json()).then(d=>{
    const val=it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR',{maximumFractionDigits:2})+' '+it.unit;
    el.innerHTML=`<h2>${it.label}</h2>${explain(it.label)?'<p class="explain">'+explain(it.label)+'</p>':''}<div class="big${it.value===null?' na':''}">${val}</div>
     <p class="muted basis-line">${basisInfo(it,applied)}</p>
-    <p class="muted">${it.change?'전일 대비 <span class="change '+cls+'">'+it.change+'</span> · ':''}<span class="badge ${it.status==='확인'?'ok':''}">${it.status}</span></p>
+    <p class="muted">${it.change?'전일 대비 <span class="change '+cls+'">'+it.change+'</span> · ':''}<span class="badge ${it.value!==null?'ok':''}">${it.status}</span></p>
     ${it.value===null&&it.unavailable_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${it.unavailable_reason}</p><p><strong>언제 갱신되나요?</strong> ${it.next_update||'매일 오전 9시·저녁 9시 정기 갱신'}</p></div>`:''}
     <p class="muted">출처: <a href="${it.source_url}" target="_blank" rel="noopener">${it.source}</a></p>`;
    box.appendChild(el);
