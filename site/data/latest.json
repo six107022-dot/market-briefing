@@ -1,0 +1,96 @@
+{
+ "basis_note": "거래소 정규장 기준, 넥스트레이드 합산 제외. 확인 못 한 항목은 확인 불가로 표시합니다.",
+ "disclosures": [],
+ "disclosures_note": "OpenDART 인증키 발급 후 자동 수집 예정. 그전에는 확인 불가로 표시합니다.",
+ "items": [
+  {
+   "as_of": null,
+   "change": null,
+   "key": "kospi_foreign_today",
+   "label": "코스피 외국인 당일 순매수",
+   "source": "한국거래소 KRX Data Marketplace 투자자별 거래실적",
+   "source_url": "https://data.krx.co.kr/",
+   "status": "확인 불가",
+   "unit": "억 원",
+   "value": null
+  },
+  {
+   "as_of": null,
+   "change": null,
+   "key": "kospi_foreign_5d",
+   "label": "최근 5거래일 외국인 누적",
+   "source": "한국거래소 일별 기록 합산",
+   "source_url": "https://data.krx.co.kr/",
+   "status": "확인 불가 (일별 기록 부족)",
+   "unit": "억 원",
+   "value": null
+  },
+  {
+   "as_of": null,
+   "change": null,
+   "key": "kospi_foreign_20d",
+   "label": "최근 20거래일 외국인 누적",
+   "source": "한국거래소 일별 기록 합산",
+   "source_url": "https://data.krx.co.kr/",
+   "status": "확인 불가 (일별 기록 부족)",
+   "unit": "억 원",
+   "value": null
+  },
+  {
+   "as_of": null,
+   "change": null,
+   "key": "samsung_foreign",
+   "label": "삼성전자 외국인 수급",
+   "source": "한국거래소 투자자별 거래실적(개별종목)",
+   "source_url": "https://data.krx.co.kr/",
+   "status": "확인 불가",
+   "unit": "억 원",
+   "value": null
+  },
+  {
+   "as_of": null,
+   "change": null,
+   "key": "hynix_foreign",
+   "label": "SK하이닉스 외국인 수급",
+   "source": "한국거래소 투자자별 거래실적(개별종목)",
+   "source_url": "https://data.krx.co.kr/",
+   "status": "확인 불가",
+   "unit": "억 원",
+   "value": null
+  },
+  {
+   "as_of": null,
+   "change": null,
+   "key": "usdkrw",
+   "label": "원·달러 환율 (종가)",
+   "source": "한국은행 ECOS 731Y003",
+   "source_url": "https://ecos.bok.or.kr/",
+   "status": "확인 불가 (ECOS 인증키 필요)",
+   "unit": "원",
+   "value": null
+  },
+  {
+   "as_of": null,
+   "change": null,
+   "key": "us10y",
+   "label": "미국 10년물 국채금리",
+   "source": "FRED DGS10",
+   "source_url": "https://fred.stlouisfed.org/series/DGS10",
+   "status": "확인 불가 (자동 수집 설정 전)",
+   "unit": "%",
+   "value": null
+  },
+  {
+   "as_of": "2026-12-24 미국 종가",
+   "change": "-88.01 (-0.90%)",
+   "key": "sox",
+   "label": "필라델피아 반도체지수 (SOX)",
+   "source": "Nasdaq Index 공식 페이지",
+   "source_url": "https://indexes.nasdaqomx.com/index/overview/sox",
+   "status": "확인",
+   "unit": "pt",
+   "value": 9743.25
+  }
+ ],
+ "updated_at_kst": "2026-12-28 11:52"
+}

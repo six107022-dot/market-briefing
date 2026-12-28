@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:#f6f7f4;color:#1c2420;line-height:1.6}
+header{background:#17352a;color:#fff;padding:20px 16px}header h1{margin:0;font-size:1.35rem}header p{margin:6px 0 0;opacity:.85;font-size:.92rem}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px;background:#eef2e4}nav a{color:#17352a;text-decoration:none;font-weight:700;background:#fff;padding:6px 12px;border-radius:999px;border:1px solid #d5ddc4}
+main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.card h2{margin:0 0 4px;font-size:1.05rem}.big{font-size:1.7rem;font-weight:800}.muted{color:#667;font-size:.88rem}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#fff3cd;font-size:.8rem;font-weight:700}
+.badge.ok{background:#d9f2e2}.up{color:#c62828}.down{color:#1565c0}
+footer{max-width:760px;margin:0 auto;padding:16px;color:#667;font-size:.88rem}
+a{color:#17603f}textarea{width:100%;min-height:220px;padding:12px;border-radius:10px;border:1px solid #ccc;font:inherit}
+button{background:#17352a;color:#fff;border:0;padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer}
