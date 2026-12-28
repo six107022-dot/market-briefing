@@ -12,7 +12,8 @@
    "source_url": "https://data.krx.co.kr/",
    "status": "확인 불가",
    "unit": "억 원",
-   "value": null
+   "value": null,
+   "group": "외국인 수급"
   },
   {
    "as_of": null,
@@ -23,7 +24,8 @@
    "source_url": "https://data.krx.co.kr/",
    "status": "확인 불가 (일별 기록 부족)",
    "unit": "억 원",
-   "value": null
+   "value": null,
+   "group": "외국인 수급"
   },
   {
    "as_of": null,
@@ -34,7 +36,8 @@
    "source_url": "https://data.krx.co.kr/",
    "status": "확인 불가 (일별 기록 부족)",
    "unit": "억 원",
-   "value": null
+   "value": null,
+   "group": "외국인 수급"
   },
   {
    "as_of": null,
@@ -45,7 +48,8 @@
    "source_url": "https://data.krx.co.kr/",
    "status": "확인 불가",
    "unit": "억 원",
-   "value": null
+   "value": null,
+   "group": "외국인 수급"
   },
   {
    "as_of": null,
@@ -56,7 +60,8 @@
    "source_url": "https://data.krx.co.kr/",
    "status": "확인 불가",
    "unit": "억 원",
-   "value": null
+   "value": null,
+   "group": "외국인 수급"
   },
   {
    "as_of": null,
@@ -67,18 +72,20 @@
    "source_url": "https://ecos.bok.or.kr/",
    "status": "확인 불가 (ECOS 인증키 필요)",
    "unit": "원",
-   "value": null
+   "value": null,
+   "group": "종합 시장 상황판"
   },
   {
-   "as_of": null,
-   "change": null,
+   "as_of": "2026-12-22 미국 종가",
+   "change": "+0.00%p",
    "key": "us10y",
    "label": "미국 10년물 국채금리",
    "source": "FRED DGS10",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
-   "status": "확인 불가 (자동 수집 설정 전)",
+   "status": "확인",
    "unit": "%",
-   "value": null
+   "value": 5.02,
+   "group": "종합 시장 상황판"
   },
   {
    "as_of": "2026-12-24 미국 종가",
@@ -89,8 +96,81 @@
    "source_url": "https://indexes.nasdaqomx.com/index/overview/sox",
    "status": "확인",
    "unit": "pt",
-   "value": 9743.25
+   "value": 9743.25,
+   "group": "종합 시장 상황판"
+  },
+  {
+   "key": "dow",
+   "label": "다우지수",
+   "unit": "pt",
+   "group": "종합 시장 상황판",
+   "source": "FRED DJIA (S&P Dow Jones Indices)",
+   "source_url": "https://fred.stlouisfed.org/series/DJIA",
+   "value": 50539.15,
+   "as_of": "2026-12-24 미국 종가",
+   "change": "+432.69 (+0.86%)",
+   "status": "확인"
+  },
+  {
+   "key": "nasdaq",
+   "label": "나스닥종합지수",
+   "unit": "pt",
+   "group": "종합 시장 상황판",
+   "source": "FRED NASDAQCOM (Nasdaq)",
+   "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+   "value": 25187.15,
+   "as_of": "2026-12-24 미국 종가",
+   "change": "+158.19 (+0.63%)",
+   "status": "확인"
+  },
+  {
+   "key": "sp500",
+   "label": "S&P500",
+   "unit": "pt",
+   "group": "종합 시장 상황판",
+   "source": "FRED SP500 (S&P Dow Jones Indices)",
+   "source_url": "https://fred.stlouisfed.org/series/SP500",
+   "value": 7378.44,
+   "as_of": "2026-12-23 미국 종가",
+   "change": "+60.37 (+0.82%)",
+   "status": "확인"
+  },
+  {
+   "key": "vix",
+   "label": "VIX 변동성지수",
+   "unit": "pt",
+   "group": "종합 시장 상황판",
+   "source": "FRED VIXCLS (CBOE)",
+   "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+   "value": 15.68,
+   "as_of": "2026-12-23 미국 종가",
+   "change": "-1.67pt",
+   "status": "확인"
+  },
+  {
+   "key": "dollar_index",
+   "label": "달러지수 (연준 광의 명목지수)",
+   "unit": "pt",
+   "group": "종합 시장 상황판",
+   "source": "FRED DTWEXBGS (연방준비제도, ICE DXY와 다른 지수)",
+   "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+   "value": 125.8799,
+   "as_of": "2026-12-18 미국 종가",
+   "change": "+0.10pt",
+   "status": "확인"
+  },
+  {
+   "key": "wti",
+   "label": "국제유가 WTI",
+   "unit": "달러/배럴",
+   "group": "종합 시장 상황판",
+   "source": "FRED DCOILWTICO (EIA)",
+   "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+   "value": 86.64,
+   "as_of": "2026-12-22 미국 종가",
+   "change": "+2.17달러",
+   "status": "확인"
   }
  ],
- "updated_at_kst": "2026-12-28 11:52"
+ "updated_at_kst": "2026-12-28 12:21"
 }

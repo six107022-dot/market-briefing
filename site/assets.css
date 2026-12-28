@@ -9,3 +9,4 @@ main{max-width:760px;margin:0 auto;padding:16px}
 footer{max-width:760px;margin:0 auto;padding:16px;color:#667;font-size:.88rem}
 a{color:#17603f}textarea{width:100%;min-height:220px;padding:12px;border-radius:10px;border:1px solid #ccc;font:inherit}
 button{background:#17352a;color:#fff;border:0;padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer}
+.group{margin:22px 4px 2px;font-size:1.15rem;color:#17352a}

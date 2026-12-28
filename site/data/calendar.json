@@ -1,0 +1,261 @@
+{
+ "note": "공식 발표 일정 기준 '예정'입니다. 일정은 변경될 수 있으니 출처에서 다시 확인하세요.",
+ "events": [
+  {
+   "date": "2027-01-08",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-01-08 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-01-13 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-01-27",
+   "title": "미국 FOMC 금리 결정",
+   "time_kst": "2027-01-28 04:00 KST",
+   "status": "예정",
+   "source": "미국 연방준비제도 공식 일정 (2026-11-12 수정)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "date": "2027-02-05",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-02-05 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-02-11",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-02-11 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-03-05",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-03-05 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-03-10",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-03-10 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-03-17",
+   "title": "미국 FOMC 금리 결정 (경제전망 발표)",
+   "time_kst": "2027-03-18 03:00 KST",
+   "status": "예정",
+   "source": "미국 연방준비제도 공식 일정 (2026-11-12 수정)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "date": "2027-04-02",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-04-02 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-04-13",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-04-13 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-04-28",
+   "title": "미국 FOMC 금리 결정",
+   "time_kst": "2027-04-29 03:00 KST",
+   "status": "예정",
+   "source": "미국 연방준비제도 공식 일정 (2026-11-12 수정)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "date": "2027-05-07",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-05-07 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-05-12",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-05-12 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-06-04",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-06-04 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-06-09",
+   "title": "미국 FOMC 금리 결정 (경제전망 발표)",
+   "time_kst": "2027-06-10 03:00 KST",
+   "status": "예정",
+   "source": "미국 연방준비제도 공식 일정 (2026-11-12 수정)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "date": "2027-06-10",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-06-10 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-07-02",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-07-02 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-07-14",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-07-14 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-07-28",
+   "title": "미국 FOMC 금리 결정",
+   "time_kst": "2027-07-29 03:00 KST",
+   "status": "예정",
+   "source": "미국 연방준비제도 공식 일정 (2026-11-12 수정)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "date": "2027-08-06",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-08-06 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-08-11",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-08-11 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-09-03",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-09-03 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-09-14",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-09-14 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-09-15",
+   "title": "미국 FOMC 금리 결정 (경제전망 발표)",
+   "time_kst": "2027-09-16 03:00 KST",
+   "status": "예정",
+   "source": "미국 연방준비제도 공식 일정 (2026-11-12 수정)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "date": "2027-10-08",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-10-08 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-10-14",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-10-14 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-10-26",
+   "title": "미국 FOMC 전략 회의 (금리 결정 없음)",
+   "time_kst": "2027-10-26~27",
+   "status": "예정",
+   "source": "미국 연방준비제도 공식 일정 (2026-11-12 수정)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "date": "2027-11-05",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-11-05 21:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-11-10",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-11-10 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-11-17",
+   "title": "미국 FOMC 금리 결정 (경제전망 발표)",
+   "time_kst": "2027-11-18 04:00 KST",
+   "status": "예정",
+   "source": "미국 연방준비제도 공식 일정 (2026-11-12 수정)",
+   "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+  },
+  {
+   "date": "2027-12-03",
+   "title": "미국 고용보고서 발표",
+   "time_kst": "2027-12-03 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  },
+  {
+   "date": "2027-12-10",
+   "title": "미국 소비자물가지수(CPI) 발표",
+   "time_kst": "2027-12-10 22:30 KST",
+   "status": "예정",
+   "source": "미국 노동통계국(BLS) 공식 일정",
+   "source_url": "https://www.bls.gov/schedule/2027/home.htm"
+  }
+ ]
+}

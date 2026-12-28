@@ -1,40 +1,59 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>외국인 수급 및 국내 증시 종합 브리핑 현황표 | 김본부장</title>
-<meta name="description" content="코스피 외국인 수급, 삼성전자·SK하이닉스 수급, 원달러 환율, 미국 10년물 금리, 필라델피아 반도체지수를 매일 오전 9시와 저녁 9시 기준으로 정리합니다.">
+<title>김본부장의 오늘 증시 수급 브리핑 현황판 | 외국인·기관 자금 흐름과 글로벌 시장 위험 데이터</title>
+<meta name="description" content="외국인·기관 자금 흐름과 글로벌 시장 위험 데이터를 매일 확인하는 증시 상황실. 코스피 외국인 수급, 미국 증시·환율·금리·변동성, 경제지표 일정을 매일 오전 9시와 저녁 9시 기준으로 정리합니다.">
 <link rel="stylesheet" href="assets.css"></head><body>
-<header><h1>외국인 수급 및 국내 증시 종합 브리핑</h1><p>매일 오전 9시 · 저녁 9시 (한국시간) 기준 · 거래소 정규장 기준, 넥스트레이드 합산 제외</p></header>
+<header><h1>김본부장의 오늘 증시 수급 브리핑 현황판</h1><p>외국인·기관 자금 흐름과 글로벌 시장 위험 데이터를 매일 확인하는 증시 상황실</p>
+<p>매일 오전 9시 · 저녁 9시 (한국시간) 기준 · 거래소 정규장 기준, 넥스트레이드 합산 제외</p></header>
 <nav><a href="./">오늘 현황</a><a href="briefing/">날짜별 브리핑</a><a href="stocks/">종목별 수급</a><a href="sources.html">출처와 기준</a><a href="https://money-calculator-31f.pages.dev/">무료 생활 계산기</a><a href="https://blog.naver.com/six1070">김본부장 블로그</a></nav>
 <main>
 <p class="muted" id="updated">불러오는 중…</p>
 <div id="items"></div>
+<section class="card"><h2>투자 경제 캘린더</h2>
+<p class="muted" id="cal-note"></p><div id="calendar"></div></section>
 <section class="card"><h2>국내 주요 실적·공시</h2><p id="disc" class="muted"></p></section>
 <section class="card"><h2>네이버 블로그 게시용 원고</h2>
 <p class="muted">아래 원고를 복사해 블로그에 붙여넣을 수 있습니다. 확인되지 않은 항목은 원고에 넣지 않습니다.</p>
 <textarea id="draft" readonly></textarea>
 <p><button onclick="navigator.clipboard.writeText(document.getElementById('draft').value)">원고 복사</button></p></section>
 <section class="card"><h2>읽는 법</h2>
-<p><strong>확정</strong>은 거래소·공식 출처에서 확인한 수치, <strong>전망</strong>은 기관·증권사 예상, <strong>추진</strong>은 아직 확정되지 않은 계획을 뜻합니다. 이 페이지는 전망과 확정을 섞어 쓰지 않으며, 검증되지 않은 정보는 표시하지 않습니다.</p></section>
+<p><strong>확정</strong>은 거래소·공식 출처에서 확인한 수치, <strong>예정</strong>은 공식 발표 일정, <strong>전망</strong>은 기관·증권사 예상, <strong>추진</strong>은 아직 확정되지 않은 계획을 뜻합니다. 이 페이지는 전망과 확정을 섞어 쓰지 않으며, 검증되지 않은 정보는 표시하지 않습니다. 지표는 시장 상황을 확인하는 참고 자료이며 매매 신호가 아닙니다.</p></section>
 </main>
 <footer>정보 제공 목적이며 투자 권유가 아닙니다. 수치는 기준 시각과 출처를 함께 확인하세요. © 김본부장</footer>
 <script>
+const GROUP_ORDER=['외국인 수급','종합 시장 상황판'];
 fetch('data/latest.json').then(r=>r.json()).then(d=>{
  document.getElementById('updated').textContent='마지막 갱신: '+d.updated_at_kst+' KST · '+d.basis_note;
  const box=document.getElementById('items');let lines=[];
  const now=new Date();const pad=n=>String(n).padStart(2,'0');
  const slot=now.getHours()<12?'오전 9시':'오후 9시';
- lines.push(`[외국인 수급 및 국내 증시 종합 브리핑 ${now.getFullYear()}.${pad(now.getMonth()+1)}.${pad(now.getDate())}. ${slot} 기준]`,'');
- d.items.forEach(it=>{
-  const el=document.createElement('section');el.className='card';
-  const val=it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR')+' '+it.unit;
-  el.innerHTML=`<h2>${it.label}</h2><div class="big">${val}</div>
-   <p class="muted">${it.as_of?it.as_of+' · ':''}${it.change?'전일 대비 '+it.change+' · ':''}<span class="badge ${it.status==='확인'?'ok':''}">${it.status}</span></p>
-   <p class="muted">출처: <a href="${it.source_url}" target="_blank" rel="noopener">${it.source}</a></p>`;
-  box.appendChild(el);
-  if(it.value!==null)lines.push(`■ ${it.label}`,'',`${val}${it.change?' (전일 대비 '+it.change+')':''}`,it.as_of?`기준: ${it.as_of}`:'','');
+ lines.push(`[김본부장의 오늘 증시 수급 브리핑 현황판 ${now.getFullYear()}.${pad(now.getMonth()+1)}.${pad(now.getDate())}. ${slot} 기준]`,'');
+ GROUP_ORDER.forEach(g=>{
+  const items=d.items.filter(it=>(it.group||'외국인 수급')===g);
+  if(!items.length)return;
+  const h=document.createElement('h2');h.className='group';h.textContent=g;box.appendChild(h);
+  lines.push(`■ ${g}`,'');
+  items.forEach(it=>{
+   const el=document.createElement('section');el.className='card';
+   const val=it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR',{maximumFractionDigits:2})+' '+it.unit;
+   el.innerHTML=`<h2>${it.label}</h2><div class="big">${val}</div>
+    <p class="muted">${it.as_of?it.as_of+' · ':''}${it.change?'전일 대비 '+it.change+' · ':''}<span class="badge ${it.status==='확인'?'ok':''}">${it.status}</span></p>
+    <p class="muted">출처: <a href="${it.source_url}" target="_blank" rel="noopener">${it.source}</a></p>`;
+   box.appendChild(el);
+   if(it.value!==null)lines.push(`- ${it.label}: ${val}${it.change?' (전일 대비 '+it.change+')':''}${it.as_of?' · '+it.as_of:''}`);
+  });
+  lines.push('');
  });
  document.getElementById('disc').textContent=d.disclosures.length?d.disclosures.join('\n'):d.disclosures_note;
  lines.push('자세한 내용은 김본부장 블로그에서 확인하세요.','정보 제공 목적이며 투자 권유가 아닙니다.');
  document.getElementById('draft').value=lines.join('\n');
 }).catch(()=>{document.getElementById('updated').textContent='데이터를 불러오지 못했습니다.'});
+fetch('data/calendar.json').then(r=>r.json()).then(c=>{
+ document.getElementById('cal-note').textContent=c.note;
+ const today=new Date().toISOString().slice(0,10);
+ const upcoming=c.events.filter(e=>e.date>=today).slice(0,8);
+ document.getElementById('calendar').innerHTML=upcoming.length?upcoming.map(e=>
+  `<p><strong>${e.date}</strong> ${e.title}<br><span class="muted">${e.time_kst} · ${e.status} · 출처: <a href="${e.source_url}" target="_blank" rel="noopener">${e.source}</a></span></p>`).join('')
+  :'<p class="muted">등록된 예정 일정이 없습니다.</p>';
+}).catch(()=>{document.getElementById('cal-note').textContent='일정을 불러오지 못했습니다.'});
 </script></body></html>
