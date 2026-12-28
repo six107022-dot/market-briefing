@@ -10,7 +10,7 @@ fetch('../data/latest.json').then(r=>r.json()).then(d=>{
  const box=document.getElementById('items');
  d.items.filter(i=>['samsung_foreign','hynix_foreign'].includes(i.key)).forEach(it=>{
   const el=document.createElement('section');el.className='card';
-  el.innerHTML=`<h2>${it.label}</h2><div class="big">${it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR')+' '+it.unit}</div><p class="muted"><span class="badge">${it.status}</span> 출처: <a href="${it.source_url}">${it.source}</a></p>`;
+  el.innerHTML=`<h2>${it.label}</h2><div class="big">${it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR')+' '+it.unit}</div><p class="muted"><span class="badge">${it.status}</span></p>${it.value===null&&it.unavailable_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${it.unavailable_reason}</p><p><strong>언제 갱신되나요?</strong> ${it.next_update||''}</p></div>`:''}<p class="muted">출처: <a href="${it.source_url}">${it.source}</a></p>`;
   box.appendChild(el);});
 });
 </script></body></html>

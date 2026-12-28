@@ -48,6 +48,52 @@ ITEM_SEED = [
      "source": "FRED DCOILWTICO (EIA)", "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO"},
 ]
 
+# 확인 불가 사유와 해소·갱신 시간대 안내.
+# 실제 사유만 적는다: 거래소 확정치 미기록, 장부 기록 부족, 인증키 발급 전, 자동 수집 실패.
+# 정기 갱신은 매일 오전 9시·저녁 9시(KST). 발표 시각은 PLAN.md의 출처 검증 결과 기준.
+KRX_REASON = "한국거래소 확정 수치를 아직 기록하지 않았습니다. 거래소 자료는 로그인 조회가 필요해 확인 후 기록합니다."
+KRX_NEXT = "거래일 정규장 마감 후 15:45경 1차, 18:00경 최종 확정 → 저녁 9시 갱신에 반영 (다음 날 오전 9시에는 전 거래일 확정치 기준)"
+US_NEXT = "미국 영업일 장 마감 후 → 다음 날 오전 9시 갱신에 반영 시도 (미국 휴장일에는 직전 종가 유지)"
+UNAVAILABLE_INFO = {
+    "kospi_foreign_today": (KRX_REASON, KRX_NEXT),
+    "samsung_foreign": (KRX_REASON, KRX_NEXT),
+    "hynix_foreign": (KRX_REASON, KRX_NEXT),
+    "kospi_foreign_5d": (None, "일별 확정치가 5거래일 쌓인 뒤부터 표시 → 매일 저녁 9시 갱신에서 누적 계산"),
+    "kospi_foreign_20d": (None, "일별 확정치가 20거래일 쌓인 뒤부터 표시 → 매일 저녁 9시 갱신에서 누적 계산"),
+    "usdkrw": ("한국은행 ECOS 인증키 발급 전이라 자동 수집을 켜지 못했습니다.",
+               "인증키 등록 후 영업일 15:30 종가 확정 → 저녁 9시 갱신에 반영 (오전 9시에는 전 영업일 종가)"),
+    "sox": ("Nasdaq 공식 페이지에서 전일 종가를 아직 확인하지 못했습니다.", US_NEXT),
+}
+for _k in FRED_SERIES:
+    UNAVAILABLE_INFO.setdefault(_k, ("자동 수집에 실패했거나 아직 수집 전입니다. 추정하지 않고 비워 둡니다.", US_NEXT))
+
+def ledger_row_count():
+    if not LEDGER.exists():
+        return 0
+    return sum(1 for r in csv.DictReader(LEDGER.open(encoding="utf-8")) if r.get("kospi_foreign"))
+
+def apply_unavailable_info(data):
+    """값이 없는 항목에 사유(unavailable_reason)와 다음 갱신 안내(next_update)를 붙인다."""
+    rows = ledger_row_count()
+    for item in data["items"]:
+        if item.get("value") is not None:
+            item.pop("unavailable_reason", None)
+            item.pop("next_update", None)
+            continue
+        reason, nxt = UNAVAILABLE_INFO.get(item["key"], ("아직 확인하지 못했습니다.", "매일 오전 9시·저녁 9시 정기 갱신"))
+        if item["key"] in ("kospi_foreign_5d", "kospi_foreign_20d"):
+            need = 5 if item["key"].endswith("5d") else 20
+            reason = f"일별 확정치 기록이 {rows}거래일분뿐이라 {need}거래일 누적을 계산할 수 없습니다. 추정하지 않습니다."
+        item["unavailable_reason"] = reason
+        item["next_update"] = nxt
+    if not data.get("disclosures"):
+        data["disclosures_reason"] = "금융감독원 OpenDART 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
+        data["disclosures_next_update"] = "인증키 등록 후 매일 오전 9시·저녁 9시 갱신에서 최근 공시를 수집합니다. 공시 자체는 장중 실시간으로 발표됩니다."
+    else:
+        data.pop("disclosures_reason", None)
+        data.pop("disclosures_next_update", None)
+    return data
+
 def fetch(url):
     # 일부 실행 환경에서는 urllib이 프록시 인증을 처리하지 못해 curl을 먼저 쓴다.
     import shutil, subprocess
@@ -209,6 +255,7 @@ def main():
         data["disclosures"] = disclosures
         data["disclosures_note"] = "OpenDART 최근 공시 (확정 공시 기준, 전망 아님)"
 
+    apply_unavailable_info(data)
     data["updated_at_kst"] = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     CALENDAR.write_text(json.dumps(build_calendar(), ensure_ascii=False, indent=1), encoding="utf-8")

@@ -38,13 +38,16 @@ fetch('data/latest.json').then(r=>r.json()).then(d=>{
    const val=it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR',{maximumFractionDigits:2})+' '+it.unit;
    el.innerHTML=`<h2>${it.label}</h2><div class="big">${val}</div>
     <p class="muted">${it.as_of?it.as_of+' · ':''}${it.change?'전일 대비 '+it.change+' · ':''}<span class="badge ${it.status==='확인'?'ok':''}">${it.status}</span></p>
+    ${it.value===null&&it.unavailable_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${it.unavailable_reason}</p><p><strong>언제 갱신되나요?</strong> ${it.next_update||'매일 오전 9시·저녁 9시 정기 갱신'}</p></div>`:''}
     <p class="muted">출처: <a href="${it.source_url}" target="_blank" rel="noopener">${it.source}</a></p>`;
    box.appendChild(el);
    if(it.value!==null)lines.push(`- ${it.label}: ${val}${it.change?' (전일 대비 '+it.change+')':''}${it.as_of?' · '+it.as_of:''}`);
   });
   lines.push('');
  });
- document.getElementById('disc').textContent=d.disclosures.length?d.disclosures.join('\n'):d.disclosures_note;
+ const disc=document.getElementById('disc');
+ if(d.disclosures.length){disc.textContent=d.disclosures.join('\n');}
+ else{disc.innerHTML='확인 불가'+(d.disclosures_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${d.disclosures_reason}</p><p><strong>언제 갱신되나요?</strong> ${d.disclosures_next_update||''}</p></div>`:'');}
  lines.push('자세한 내용은 김본부장 블로그에서 확인하세요.','정보 제공 목적이며 투자 권유가 아닙니다.');
  document.getElementById('draft').value=lines.join('\n');
 }).catch(()=>{document.getElementById('updated').textContent='데이터를 불러오지 못했습니다.'});
