@@ -256,9 +256,14 @@ def main():
         data["disclosures_note"] = "OpenDART 최근 공시 (확정 공시 기준, 전망 아님)"
 
     apply_unavailable_info(data)
-    data["updated_at_kst"] = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
+    applied = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
+    data["updated_at_kst"] = applied
+    data["applied_at_kst"] = applied  # 홈페이지 상단 「데이터 적용 시각」 표시용
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    CALENDAR.write_text(json.dumps(build_calendar(), ensure_ascii=False, indent=1), encoding="utf-8")
+    calendar = build_calendar()
+    calendar["updated_at_kst"] = applied
+    calendar["applied_at_kst"] = applied
+    CALENDAR.write_text(json.dumps(calendar, ensure_ascii=False, indent=1), encoding="utf-8")
     print("updated:", sorted(updates) or "none (확인 불가 유지)",
           "| disclosures:", len(disclosures) if disclosures else "확인 불가 유지",
           "| calendar events:", len(build_calendar()["events"]))

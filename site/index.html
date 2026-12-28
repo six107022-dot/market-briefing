@@ -7,6 +7,7 @@
 <p class="meta">매일 오전 9시 · 저녁 9시 (한국시간) 기준 · 거래소 정규장 기준, 넥스트레이드 합산 제외</p></div></div></header>
 <nav><a href="./">오늘 현황</a><a href="briefing/">날짜별 브리핑</a><a href="stocks/">종목별 수급</a><a href="#guide">수급현황표 보는법</a><a href="sources.html">출처와 기준</a><a href="https://money-calculator-31f.pages.dev/">무료 생활 계산기</a><a href="https://blog.naver.com/six1070">김본부장 블로그</a></nav>
 <main>
+<div class="applied-banner" role="status"><strong>데이터 적용 시각: <span id="applied-at">불러오는 중…</span></strong><span class="applied-note">이 시각에 홈페이지 데이터가 적용됐습니다. 항목마다 기준 날짜·시각이 다를 수 있으니 각 카드의 「기준」을 함께 확인하세요. 오래된 기준은 카드에 경과 일수를 표시합니다.</span></div>
 <section class="card summary" id="today-summary"><h2>오늘 한눈에 보기</h2>
 <p class="muted" id="summary-updated">불러오는 중…</p>
 <div id="summary-body"><p>오늘 수치를 불러오고 있습니다.</p></div>
@@ -117,12 +118,25 @@ const EXPLAIN=[
 function explain(label){const f=EXPLAIN.find(e=>label.includes(e[0]));return f?f[1]:'';}
 function findItem(d,key){return d.items.find(it=>it.label.includes(key));}
 function dirText(it){if(!it||it.value===null)return '확인 불가';const v=Number(it.value);return (v>0?'순매수 ':v<0?'순매도 ':'보합 ')+Math.abs(v).toLocaleString('ko-KR')+' '+it.unit;}
+function basisInfo(it,applied){
+ if(!it.as_of)return '기준: 확인 불가 (기준 시각 없음)';
+ const m=String(it.as_of).match(/(\d{4})-(\d{2})-(\d{2})/);
+ if(!m)return '기준: '+it.as_of;
+ const base=Date.UTC(+m[1],+m[2]-1,+m[3]);
+ const am=String(applied).match(/(\d{4})-(\d{2})-(\d{2})/);
+ const ref=am?Date.UTC(+am[1],+am[2]-1,+am[3]):Date.now();
+ const days=Math.round((ref-base)/86400000);
+ if(days<=0)return '기준: '+it.as_of+' (적용일 기준)';
+ return '기준: '+it.as_of+' <span class="badge '+(days>=4?'stale':'')+'">기준일로부터 '+days+'일 경과</span>';
+}
 const GROUP_ORDER=['외국인 수급','종합 시장 상황판'];
 fetch('data/latest.json').then(r=>r.json()).then(d=>{
- document.getElementById('updated').textContent='마지막 갱신: '+d.updated_at_kst+' KST · '+d.basis_note;
+ const applied=d.applied_at_kst||d.updated_at_kst;
+ document.getElementById('applied-at').textContent=applied+' KST';
+ document.getElementById('updated').textContent='데이터 적용 시각: '+applied+' KST · '+d.basis_note;
 
  const okCount=d.items.filter(it=>it.value!==null).length;
- document.getElementById('summary-updated').textContent='마지막 갱신: '+d.updated_at_kst+' KST · 확인된 항목 '+okCount+'개 / 전체 '+d.items.length+'개';
+ document.getElementById('summary-updated').textContent='데이터 적용 시각: '+applied+' KST · 확인된 항목 '+okCount+'개 / 전체 '+d.items.length+'개';
  const flow=findItem(d,'외국인 당일'), sam=findItem(d,'삼성전자'), hynix=findItem(d,'SK하이닉스');
  const sox=findItem(d,'반도체지수'), vix=findItem(d,'VIX'), fx=findItem(d,'환율');
  const us=[findItem(d,'다우'),findItem(d,'나스닥'),findItem(d,'S&P500')].filter(it=>it&&it.change);
@@ -137,7 +151,7 @@ fetch('data/latest.json').then(r=>r.json()).then(d=>{
  const box=document.getElementById('items');let lines=[];
  const now=new Date();const pad=n=>String(n).padStart(2,'0');
  const slot=now.getHours()<12?'오전 9시':'오후 9시';
- lines.push(`[김본부장의 오늘 증시 수급 브리핑 현황판 ${now.getFullYear()}.${pad(now.getMonth()+1)}.${pad(now.getDate())}. ${slot} 기준]`,'');
+ lines.push(`[김본부장의 오늘 증시 수급 브리핑 현황판 ${now.getFullYear()}.${pad(now.getMonth()+1)}.${pad(now.getDate())}. ${slot} 기준]`,'데이터 적용 시각: '+applied+' KST','');
  GROUP_ORDER.forEach(g=>{
   const items=d.items.filter(it=>(it.group||'외국인 수급')===g);
   if(!items.length)return;
@@ -148,7 +162,8 @@ fetch('data/latest.json').then(r=>r.json()).then(d=>{
    const cls=it.change&&it.change.trim().startsWith('+')?'up':(it.change&&it.change.trim().startsWith('-')?'down':'');
    const val=it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR',{maximumFractionDigits:2})+' '+it.unit;
    el.innerHTML=`<h2>${it.label}</h2>${explain(it.label)?'<p class="explain">'+explain(it.label)+'</p>':''}<div class="big${it.value===null?' na':''}">${val}</div>
-    <p class="muted">${it.as_of?it.as_of+' · ':''}${it.change?'전일 대비 <span class="change '+cls+'">'+it.change+'</span> · ':''}<span class="badge ${it.status==='확인'?'ok':''}">${it.status}</span></p>
+    <p class="muted basis-line">${basisInfo(it,applied)}</p>
+    <p class="muted">${it.change?'전일 대비 <span class="change '+cls+'">'+it.change+'</span> · ':''}<span class="badge ${it.status==='확인'?'ok':''}">${it.status}</span></p>
     ${it.value===null&&it.unavailable_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${it.unavailable_reason}</p><p><strong>언제 갱신되나요?</strong> ${it.next_update||'매일 오전 9시·저녁 9시 정기 갱신'}</p></div>`:''}
     <p class="muted">출처: <a href="${it.source_url}" target="_blank" rel="noopener">${it.source}</a></p>`;
    box.appendChild(el);
@@ -161,9 +176,9 @@ fetch('data/latest.json').then(r=>r.json()).then(d=>{
  else{disc.innerHTML='확인 불가'+(d.disclosures_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${d.disclosures_reason}</p><p><strong>언제 갱신되나요?</strong> ${d.disclosures_next_update||''}</p></div>`:'');}
  lines.push('자세한 내용은 김본부장 블로그에서 확인하세요.','정보 제공 목적이며 투자 권유가 아닙니다.');
  document.getElementById('draft').value=lines.join('\n');
-}).catch(()=>{document.getElementById('updated').textContent='데이터를 불러오지 못했습니다.'});
+}).catch(()=>{document.getElementById('updated').textContent='데이터를 불러오지 못했습니다.';document.getElementById('applied-at').textContent='확인 불가 (데이터 불러오기 실패)';});
 fetch('data/calendar.json').then(r=>r.json()).then(c=>{
- document.getElementById('cal-note').textContent=c.note;
+ document.getElementById('cal-note').textContent=c.note+(c.updated_at_kst?' (일정 데이터 적용 시각: '+c.updated_at_kst+' KST)':'');
  const today=new Date().toISOString().slice(0,10);
  const upcoming=c.events.filter(e=>e.date>=today).slice(0,8);
  document.getElementById('calendar').innerHTML=upcoming.length?upcoming.map(e=>

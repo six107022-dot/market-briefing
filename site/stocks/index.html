@@ -3,7 +3,9 @@
 <title>종목별 수급 | 삼성전자·SK하이닉스 외국인 수급</title><link rel="stylesheet" href="../assets.css"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3476991310180616" crossorigin="anonymous"></script></head><body>
 <header><div class="head"><div class="brand" role="img" aria-label="돈토리"></div><div><h1>종목별 수급</h1><p>삼성전자와 SK하이닉스 외국인 수급 흐름입니다.</p></div></div></header>
 <nav><a href="../">오늘 현황</a><a href="../briefing/">날짜별 브리핑</a><a href="../sources.html">출처와 기준</a><a href="../#guide">수급현황표 보는법</a></nav>
-<main><section class="guide"><h2>먼저 읽어 주세요 · 당일 수급 확인 시간 안내</h2>
+<main>
+<div class="applied-banner" role="status"><strong>데이터 적용 시각: <span id="applied-at">불러오는 중…</span></strong><span class="applied-note">이 시각에 홈페이지 데이터가 적용됐습니다. 항목마다 기준 날짜·시각이 다를 수 있으니 각 카드의 「기준」을 함께 확인하세요. 오래된 기준은 카드에 경과 일수를 표시합니다.</span></div>
+<section class="guide"><h2>먼저 읽어 주세요 · 당일 수급 확인 시간 안내</h2>
 <p>삼성전자·SK하이닉스 외국인 수급은 시간대마다 성격이 다릅니다.</p>
 <ul>
 <li><strong>장중 (09:00~15:30)</strong>: 실시간 잠정 집계만 있어 계속 바뀝니다. 이 사이트는 장중 잠정치를 확정처럼 표시하지 않습니다.</li>
@@ -18,10 +20,11 @@
 <footer>거래소 정규장 기준. 정보 제공 목적이며 투자 권유가 아닙니다. © 김본부장</footer>
 <script>
 fetch('../data/latest.json').then(r=>r.json()).then(d=>{
+ document.getElementById('applied-at').textContent=(d.applied_at_kst||d.updated_at_kst)+' KST';
  const box=document.getElementById('items');
  d.items.filter(i=>['samsung_foreign','hynix_foreign'].includes(i.key)).forEach(it=>{
   const el=document.createElement('section');el.className='card';
-  el.innerHTML=`<h2>${it.label}</h2><div class="big${it.value===null?' na':''}">${it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR')+' '+it.unit}</div><p class="muted"><span class="badge">${it.status}</span></p>${it.value===null&&it.unavailable_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${it.unavailable_reason}</p><p><strong>언제 갱신되나요?</strong> ${it.next_update||''}</p></div>`:''}<p class="muted">출처: <a href="${it.source_url}">${it.source}</a></p>`;
+  el.innerHTML=`<h2>${it.label}</h2><div class="big${it.value===null?' na':''}">${it.value===null?'확인 불가':Number(it.value).toLocaleString('ko-KR')+' '+it.unit}</div><p class="muted basis-line">기준: ${it.as_of?it.as_of:'확인 불가 (기준 시각 없음)'}</p><p class="muted"><span class="badge">${it.status}</span></p>${it.value===null&&it.unavailable_reason?`<div class="notice"><p><strong>왜 확인 불가인가요?</strong> ${it.unavailable_reason}</p><p><strong>언제 갱신되나요?</strong> ${it.next_update||''}</p></div>`:''}<p class="muted">출처: <a href="${it.source_url}">${it.source}</a></p>`;
   box.appendChild(el);});
 });
 fetch('../data/stocks-history.json').then(r=>r.json()).then(h=>{
