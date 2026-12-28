@@ -87,8 +87,8 @@ def apply_unavailable_info(data):
         item["unavailable_reason"] = reason
         item["next_update"] = nxt
     if not data.get("disclosures"):
-        data["disclosures_reason"] = "금융감독원 OpenDART 인증키 발급 전이라 자동 수집을 켜지 못했습니다."
-        data["disclosures_next_update"] = "인증키 등록 후 매일 오전 9시·저녁 9시 갱신에서 최근 공시를 수집합니다. 공시 자체는 장중 실시간으로 발표됩니다."
+        data["disclosures_reason"] = "최근 공시를 이번 갱신에서 확인하지 못했습니다. OpenDART 인증키는 연결돼 있으나 서버 접속이 막힐 수 있어 DART 공개 목록으로도 함께 확인합니다."
+        data["disclosures_next_update"] = "매일 오전 9시·저녁 9시 갱신에서 최근 공시를 다시 수집합니다. 공시 자체는 장중 실시간으로 발표됩니다."
     else:
         data.pop("disclosures_reason", None)
         data.pop("disclosures_next_update", None)
@@ -144,20 +144,44 @@ def ecos_usdkrw():
             "change": f"{float(last['DATA_VALUE']) - float(prev['DATA_VALUE']):+.1f}원", "status": "확인"}
 
 def dart_disclosures():
-    """OpenDART 최근 공시. 인증키 없으면 None (확인 불가 유지)."""
-    key = os.environ.get("DART_API_KEY")
-    if not key:
+    """최근 공시. 1차: OpenDART API(인증키는 Secure Vault 연결 custom.opendart 경유).
+    OpenDART 서버가 수집 환경 접속을 차단하면 2차로 DART 최근공시 공개 목록을 쓴다."""
+    import subprocess
+    helper = "/home/hatch/workspace/custom-connectors/custom.opendart/bin/disclosures.py"
+    try:
+        out = subprocess.run(["python3", helper, "--days", "1", "--count", "10"],
+                             capture_output=True, timeout=60)
+        if out.returncode == 0:
+            payload = json.loads(out.stdout.decode("utf-8", "replace"))
+            if payload.get("status") == "000" and payload.get("disclosures"):
+                return payload["disclosures"]
+    except Exception:
+        pass
+    # 2차: DART(dart.fss.or.kr) 최근공시 공개 목록
+    import html as html_mod, re, shutil
+    if not shutil.which("curl"):
         return None
-    end = datetime.now(KST); start = end - timedelta(days=1)
-    url = (f"https://opendart.fss.or.kr/api/list.json?crtfc_key={key}"
-           f"&bgn_de={start:%Y%m%d}&end_de={end:%Y%m%d}&page_count=20&sort=date&sort_mth=desc")
-    payload = json.loads(fetch(url))
-    if payload.get("status") != "000":
+    out = subprocess.run(
+        ["curl", "-fsSL", "--max-time", "30", "-A", "Mozilla/5.0",
+         "-e", "https://dart.fss.or.kr/dsac001/mainAll.do",
+         "-d", "currentPage=1&maxResults=15&maxLinks=10&sort=&series=&pageGrouping=&mdayCnt=0&selectDate=&textCrpCik=",
+         "https://dart.fss.or.kr/dsac001/search.ax"],
+        capture_output=True, timeout=60)
+    if out.returncode != 0:
         return None
-    out = []
-    for row in payload.get("list", [])[:10]:
-        out.append(f"{row.get('rcept_dt','')} {row.get('corp_name','')} — {row.get('report_nm','')}")
-    return out or None
+    page = out.stdout.decode("utf-8", "replace")
+    results = []
+    for row in re.findall(r"<tr.*?</tr>", page, re.S):
+        cells = [re.sub(r"\s+", " ", html_mod.unescape(re.sub(r"<[^>]+>", " ", c))).strip()
+                 for c in re.findall(r"<td.*?</td>", row, re.S)]
+        cells = [c for c in cells if c]
+        # 셀 구성: 시각, 시장+회사명, 보고서명, 제출인, 접수일, ...
+        if len(cells) >= 5 and re.match(r"\d{2}:\d{2}", cells[0]):
+            corp = re.sub(r"^(유|코|넥|기)\s+", "", cells[1])
+            results.append(f"{cells[4]} {cells[0]} {corp} — {cells[2]}")
+        if len(results) >= 10:
+            break
+    return results or None
 
 def ledger_cumulatives():
     if not LEDGER.exists():
@@ -253,7 +277,7 @@ def main():
         disclosures = None
     if disclosures:
         data["disclosures"] = disclosures
-        data["disclosures_note"] = "OpenDART 최근 공시 (확정 공시 기준, 전망 아님)"
+        data["disclosures_note"] = "금융감독원 DART 최근 공시 (확정 공시 기준, 전망 아님)"
 
     apply_unavailable_info(data)
     applied = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
